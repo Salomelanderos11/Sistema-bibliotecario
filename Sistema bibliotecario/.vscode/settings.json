@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "Lib/mssql-jdbc-13.2.1.jre11.jar"
+    ]
+}
